@@ -471,7 +471,7 @@ function switchView(type,key){
  return view!=='records';
 }
 function draw(){
- const [type,key]=(location.hash.slice(1)||'film').split('/');
+ const [type,key]=(location.hash.slice(1)||'film/v3').split('/');
  const id=type==='shot'?Number(key):0;
  const shot=shots13[id];
  const selected=shot?(shot.orig?get(pad(shot.orig)):null):type==='video'?get(key):null;
