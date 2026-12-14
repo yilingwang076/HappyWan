@@ -1,8 +1,18 @@
 # 《友善小镇》与 HappyWan 拍摄教程
 
+## 动态成片 V3 · 前三场
+
+[下载 720P 成片](https://raw.githubusercontent.com/yilingwang076/HappyWan/main/film-source/build_dynamic_v3/film.mp4) · [下载剪映工程和素材](https://raw.githubusercontent.com/yilingwang076/HappyWan/main/film-source/build_dynamic_v3/HappyTown-V3-Jianying.zip)
+
+解压仓库后打开 `film-source/prompts.html`，选择「动态成片 → V3」。前三场共 59.125 秒，960 × 720，24 fps。点击「逐帧审阅」可定位分场素材并导出本地批注。静态 V2 使用同尺寸的压缩副本。
+
+剪映工程包内含 17 段画面、3 段分场原声和默认静音的组合三配乐。macOS 用户先退出剪映，解压后在 HappyTown-V3 目录运行 `python3 install.py`。自定义草稿目录可作为第一个参数传入。脚本会复制素材、重连路径，并在更新已有索引前备份，同名草稿会保留。仅需 Python 3。
+
+## 原项目资料
+
 黄白 · 2026 年 12 月 14 日项目快照　|　[历史版本与制作附件](https://github.com/huangbai-AI/HappyWan/releases/tag/v2026.12.14) · [按用途下载](下载说明.md) · [图文教程](tutorial/图文教程.md)
 
-**[下载最新版工作台和全部引用素材](https://github.com/huangbai-AI/HappyWan/archive/refs/heads/main.zip)**　完整解压后，用浏览器直接打开下面任一入口。两套审片台独立计时，批注只保存在自己的浏览器。
+**[下载最新版工作台和全部引用素材](https://github.com/yilingwang076/HappyWan/archive/refs/heads/main.zip)**　完整解压后，用浏览器直接打开下面任一入口。两套审片台独立计时，批注只保存在自己的浏览器。
 
 | 工作台 | 解压后打开 |
 | --- | --- |

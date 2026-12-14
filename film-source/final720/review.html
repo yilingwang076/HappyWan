@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>友善小镇 · 正片审阅</title>
+<style>
+*{box-sizing:border-box}body{background:#101112;color:#eee;margin:0;font:14px/1.6 system-ui}header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #343535;padding:14px 3vw}b{font-size:19px}a,small,#pos{color:#ffd082;text-decoration:none}button,textarea{font:inherit;background:#27292b;color:#eee;border:1px solid #393b3e;border-radius:6px;padding:7px 11px;cursor:pointer}button:hover,.on,#save{background:#ffd082;color:#211c15}main{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:24px;margin:22px 3vw}video{background:black;width:100%;height:min(66vh,56vw);display:block}nav{gap:5px;margin:15px 0}nav button{padding:6px 9px}footer{margin-top:12px}textarea{width:100%;height:100px;cursor:text;resize:vertical;margin:14px 0}aside{background:#181a1c;padding:18px;border-radius:10px}article{border-top:1px solid #353637;padding:14px 0;overflow-wrap:anywhere}article p{white-space:pre-wrap;margin:6px 0}#list{max-height:48vh;overflow:auto;margin-top:15px}#pos{font:16px monospace;margin:10px 0}.muted{color:#aaa;font-size:12px}.done{opacity:.55}#export{margin-left:auto}@media(max-width:880px){main{display:block}aside{margin-top:20px}video{height:65vw}}</style>
+<header><b>友善小镇</b><a href="../prompts.html#film/v2">返回中台</a> / 正片审阅 <span id="version"></span><button id="export">导出批注 ↓</button><a href="S02-review.html">S02 数字修订版 ↗</a></header>
+<main><section><video id="v" controls playsinline></video><footer><button id="prev">−1 帧</button><button id="next">+1 帧</button><span id="clock"></span><a id="src" target="_blank">定位素材 ↗</a><a id="prompt" target="_blank">生成提示词 ↗</a></footer><nav></nav><div class="muted">左右键逐帧 · 空格播放或暂停 · 点击场次跳转 · 输入时锁定当前帧</div></section>
+<aside><b>审片批注</b><div id="pos"></div><div id="asset" class="muted"></div><textarea placeholder="写下需要调整的画面或声音…" maxlength="2000"></textarea><div class="row"><button id="save">保存批注</button><button id="cancel">取消</button><span id="count"></span></div><p class="muted" id="hint">批注保存在当前浏览器。导出 JSON 可交给后续剪辑定位。</p><div id="list"></div></aside></main>
+<script src="cut.js"></script><script>
+const $=q=>document.querySelector(q),v=$('video'),ta=$('textarea'),key='townReview:'+cut.id,tc=f=>[Math.floor(f/86400),Math.floor(f/1440)%60,Math.floor(f/24)%60,f%24].map(x=>String(x).padStart(2,'0')).join(':')
+let notes=JSON.parse(localStorage.getItem(key)||'[]'),lock=null
+v.src=cut.file;$('#version').textContent=cut.label
+function frame(){return Math.min(cut.end-1,Math.max(0,Math.floor(v.currentTime*24+.0001)))}
+function where(f){const s=cut.parts.find(x=>f>=x.a&&f<x.b),at=s.start+Math.floor((f-s.a)*s.rate);return {version:cut.id,frame:f,timecode:tc(f),scene:s.scene,source:s.src,sourceFrame:at,sourceTime:tc(at),prompt:s.prompt}}
+function go(f){v.pause();v.currentTime=(Math.max(0,Math.min(f,cut.end-1))+.01)/24;sync()}
+function sync(){const f=frame(),o=where(f),c=lock||o;$('#clock').textContent=tc(f)+' / '+tc(cut.end);$('#pos').textContent=c.scene+' · '+c.timecode;$('#asset').textContent=c.source.split('/').pop()+' · 素材 '+c.sourceTime;$('#src').href=o.source+'#t='+o.sourceFrame/24;$('#prompt').href=o.prompt;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',o.scene===b.textContent))}
+function btn(parent,title,fn){const el=document.createElement('button');el.textContent=title;el.onclick=fn;parent.append(el)}
+for(const s of cut.parts)if(s.main)btn($('nav'),s.scene,()=>go(s.a))
+function persist(){try{localStorage.setItem(key,JSON.stringify(notes))}catch(e){$('#hint').textContent='无法持久保存，请立即导出批注。'}render()}
+function render(){const box=$('#list');box.replaceChildren();$('#count').textContent=notes.filter(x=>!x.done).length+' 条待改';for(const x of notes.sort((a,b)=>a.frame-b.frame)){const a=document.createElement('article');a.className=x.done?'done':'';btn(a,x.scene+' · '+x.timecode,()=>go(x.frame));const p=document.createElement('p');p.textContent=x.text;a.append(p);btn(a,x.done?'重新打开':'标为已改',()=>{x.done=!x.done;persist()});box.append(a)}}
+ta.onfocus=()=>{v.pause();lock=lock||where(frame());sync()}
+$('#cancel').onclick=()=>{ta.value='';lock=null;sync()}
+$('#save').onclick=()=>{if(!ta.value.trim())return;notes.push({...lock||where(frame()),text:ta.value.trim(),done:false});persist();$('#cancel').click()}
+$('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(notes,null,2)],{type:'application/json'}));a.download='友善小镇-'+cut.id+'-批注.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('#prev').onclick=()=>go(frame()-1);$('#next').onclick=()=>go(frame()+1)
+document.onkeydown=e=>{if(e.target.matches('textarea,button,video'))return;if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')v.paused?v.play():v.pause();else go(frame()+(e.key==='ArrowLeft'?-1:1))}}
+v.ontimeupdate=sync;v.onseeked=sync;v.onloadedmetadata=sync;render();sync()
+</script></html>

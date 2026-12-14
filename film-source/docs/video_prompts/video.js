@@ -330,6 +330,7 @@ function showMovie(view,t,v2,v3=false){
    jump(bar,'逐帧审阅 ↗','final720/V3-review.html');
    const update=sec=>chapters.forEach((el,i)=>i===(sec*24>=1154?2:sec*24>=577?1:0)?el.setAttribute('aria-current','page'):el.removeAttribute('aria-current'));
    update(t);
+   link(bar,'剪映工程 ↓','build_dynamic_v3/HappyTown-V3-Jianying.zip').download='HappyTown-V3-Jianying.zip';
    const vid=add(root,'video');
    vid.controls=true;vid.playsInline=true;vid.src=source;
    vid.ontimeupdate=()=>update(vid.currentTime);
