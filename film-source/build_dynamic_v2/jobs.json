@@ -1,0 +1,261 @@
+[
+  {
+    "scene": "S02",
+    "duration": 24.0,
+    "prompt": "docs/video_prompts/逐镜文字/S02 一个人的午餐/02 食堂的客套话/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/library_v7/C08.jpg",
+      "assets/library_v7/C09.jpg",
+      "assets/library_v7/C10.jpg",
+      "assets/library_v7/C11.jpg",
+      "assets/char_scene/SC03_school_cafeteria.jpg",
+      "assets/library_v7/P08.jpg",
+      "assets/voices_v11/R02_voice.wav"
+    ],
+    "boards": {
+      "012": "storyboards/2026-12-14/012.jpg",
+      "013": "storyboards/2026-12-14/013.jpg",
+      "015": "storyboards/2026-12-14/015.jpg"
+    }
+  },
+  {
+    "scene": "S03",
+    "duration": 11.0,
+    "prompt": "docs/video_prompts/逐镜文字/S03 慢了一步/03 柜门与课本/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/library_v7/C12.jpg",
+      "assets/scenes_clean_20261214/SC12_school_hallway_lockers.png",
+      "assets/library_v7/P07.jpg",
+      "assets/characters_v12/C04_G_bow.png",
+      "assets/voices_v11/R03_voice.wav"
+    ],
+    "boards": {
+      "020A": "storyboards/2026-12-14/020A.jpg"
+    }
+  },
+  {
+    "scene": "S04",
+    "duration": 33.0,
+    "prompt": "docs/video_prompts/逐镜文字/S04 最后一颗肉丸/04 最后一颗肉丸/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v9/C02.jpg",
+      "assets/library_v7/C16.jpg",
+      "assets/char_scene/SC03_school_cafeteria.jpg",
+      "assets/char_scene/SC04_home_dining_clean.png",
+      "assets/char_scene/SC07_bedroom_night_window.jpg",
+      "assets/scenes_clean_20261214/SC18.png",
+      "assets/library_v7/SC19.jpg",
+      "assets/library_v7/SC20.jpg",
+      "assets/props/P01_soup_bowl_small_meatball.png",
+      "assets/library_v7/P08.jpg",
+      "assets/library_v7/P12.jpg",
+      "assets/library_v7/P15.jpg",
+      "assets/library_v7/P16.jpg",
+      "assets/voices_v11/R04_voice.wav"
+    ],
+    "boards": {
+      "030": "storyboards/2026-12-14/030.jpg",
+      "031": "storyboards/2026-12-14/031.jpg",
+      "032": "storyboards/c02_original/032.jpg",
+      "033": "storyboards/c02_original/033.jpg",
+      "034": "storyboards/2026-12-14/034.jpg"
+    }
+  },
+  {
+    "scene": "S05",
+    "duration": 15.0,
+    "prompt": "docs/video_prompts/逐镜文字/S05 邓恩家的窗/05 邓恩家的窗/整段视频提示词.txt",
+    "refs": [
+      "assets/char_scene/C05_mr_dunn_70yo.png",
+      "assets/char_scene/C06_mrs_dunn_70yo.png",
+      "assets/char_scene/SC05_neighbor_houses_curtain.png",
+      "assets/char_scene/SC13_dunn_bedroom_sickbed.png",
+      "assets/props/P02_mrs_dunn_glasses.png",
+      "assets/library_v7/P13.jpg",
+      "assets/characters_v9/C17.png",
+      "assets/voices_v11/R05_voice.wav"
+    ],
+    "boards": {
+      "037A": "storyboards/2026-12-14/037A.jpg",
+      "038": "storyboards/2026-12-14/038.jpg"
+    }
+  },
+  {
+    "scene": "S06",
+    "duration": 31.0,
+    "prompt": "docs/video_prompts/逐镜文字/S06 对街的黑影/06 脚步停在窗外/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v9/C17.png",
+      "assets/library_v7/C18.jpg",
+      "assets/char_scene/SC01_town_street_busstop.jpg",
+      "assets/char_scene/SC06_night_street_overhead.png",
+      "assets/char_scene/SC07_bedroom_night_window.jpg",
+      "assets/scenes_clean_20261214/SC10_living_room.png",
+      "assets/char_scene/SC13_dunn_bedroom_sickbed.png",
+      "assets/props/P02_mrs_dunn_glasses.png",
+      "assets/voices_v11/R06_voice.wav"
+    ],
+    "boards": {
+      "053": "storyboards/2026-12-14/129.jpg"
+    }
+  },
+  {
+    "scene": "S07",
+    "duration": 20.0,
+    "prompt": "docs/video_prompts/逐镜文字/S07 请互相喜欢/07 广场召集/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v9/C02.jpg",
+      "assets/cast_v13/C07_current.png",
+      "assets/cast_v13/C14_current.png",
+      "assets/char_scene/SC14_townhall_square.png",
+      "assets/scenes_v13/SC14_reverse.png",
+      "assets/voices_v11/R07_voice.wav"
+    ],
+    "boards": {
+      "054": "storyboards/s07_plaza/054.png",
+      "055": "storyboards/s07_plaza/055.png",
+      "056": "storyboards/s07_plaza/056.png",
+      "057": "storyboards/s07_plaza/057.png",
+      "058": "storyboards/s07_plaza/058.png"
+    }
+  },
+  {
+    "scene": "S09",
+    "duration": 36.0,
+    "prompt": "docs/video_prompts/逐镜文字/S08 两个人的晴天/09 两个人的午餐/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v12/C04_G_bow.png",
+      "assets/char_scene/SC03_school_cafeteria.jpg",
+      "assets/library_v7/SC15.jpg",
+      "assets/props/P01_soup_bowl_small_meatball.png",
+      "assets/library_v7/P06.jpg",
+      "assets/library_v7/P07.jpg",
+      "assets/library_v7/P08.jpg",
+      "assets/voices_v11/R09_即梦午餐.wav"
+    ],
+    "boards": {
+      "068": "storyboards/2026-12-14/068.jpg",
+      "069": "storyboards/2026-12-14/069.jpg",
+      "070": "storyboards/2026-12-14/070.jpg",
+      "072": "storyboards/2026-12-14/072.jpg",
+      "073": "storyboards/2026-12-14/073.jpg",
+      "075": "storyboards/2026-12-14/075.jpg",
+      "076": "storyboards/2026-12-14/076.jpg",
+      "078": "storyboards/2026-12-14/078.jpg"
+    }
+  },
+  {
+    "scene": "S10",
+    "duration": 30.0,
+    "prompt": "docs/video_prompts/逐镜文字/S08 两个人的晴天/10 画一块像你的饼干/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v12/C04_G_bow.png",
+      "assets/library_v7/SC15.jpg",
+      "assets/library_v7/SC16.jpg",
+      "assets/library_v7/P05.jpg",
+      "assets/library_v7/P06.jpg",
+      "assets/voices_v11/R10_饼干对白参考.wav"
+    ],
+    "boards": {
+      "080": "storyboards/2026-12-14/080.jpg",
+      "081": "storyboards/2026-12-14/081.jpg",
+      "082": "storyboards/2026-12-14/082.jpg",
+      "083": "storyboards/2026-12-14/083.jpg",
+      "086": "storyboards/2026-12-14/086.jpg",
+      "087": "storyboards/2026-12-14/087.jpg",
+      "088": "storyboards/2026-12-14/088.jpg",
+      "089": "storyboards/2026-12-14/089.jpg",
+      "090": "storyboards/2026-12-14/090.jpg",
+      "090A": "storyboards/2026-12-14/090A.jpg"
+    }
+  },
+  {
+    "scene": "S11",
+    "duration": 27.0,
+    "prompt": "docs/video_prompts/逐镜文字/S09 雨夜分别/11 门外的西奥/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v9/C02.jpg",
+      "assets/characters_v12/C04_G_bow.png",
+      "assets/scenes_clean_20261214/SC10_living_room.png",
+      "assets/scenes_clean_20261214/SC17.png",
+      "assets/library_v7/P14.jpg",
+      "assets/library_v7/P17.jpg",
+      "assets/voices_v11/R11_voice.wav"
+    ],
+    "boards": {
+      "091": "storyboards/2026-12-14/091.jpg",
+      "094": "storyboards/2026-12-14/094.jpg",
+      "096": "storyboards/2026-12-14/096.jpg",
+      "097": "storyboards/2026-12-14/097.jpg"
+    }
+  },
+  {
+    "scene": "S12",
+    "duration": 35.0,
+    "prompt": "docs/video_prompts/逐镜文字/S10 妈妈归零/12 妈妈归零/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v9/C02.jpg",
+      "assets/char_scene/SC07_bedroom_night_window.jpg",
+      "assets/scenes_clean_20261214/SC10_living_room.png",
+      "assets/scenes_clean_20261214/SC17.png",
+      "assets/library_v7/P14.jpg",
+      "build_static_v2/S12.wav"
+    ],
+    "boards": {}
+  },
+  {
+    "scene": "S13",
+    "duration": 33.0,
+    "prompt": "docs/happywan_v11/13.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/char_scene/SC08_autumn_long_street.png",
+      "assets/char_scene/SC11_mom_empty_bed_doorway.png",
+      "assets/voices_v11/R13_voice.wav"
+    ],
+    "boards": {}
+  },
+  {
+    "scene": "S14",
+    "duration": 39.0,
+    "prompt": "docs/video_prompts/逐镜文字/S12 留到最后/14 一直看着我/整段视频提示词.txt",
+    "refs": [
+      "assets/characters_v9/C01.jpg",
+      "assets/characters_v9/C02.jpg",
+      "assets/characters_v9/C17.png",
+      "assets/char_scene/SC04_home_dining_clean.png",
+      "assets/char_scene/SC07_bedroom_night_window.jpg",
+      "assets/char_scene/SC11_mom_empty_bed_doorway.png",
+      "assets/library_v7/SC19.jpg",
+      "assets/library_v7/SC20.jpg",
+      "assets/library_v7/SC21.jpg",
+      "assets/props/P01_soup_bowl_small_meatball.png",
+      "assets/props/P04_wooden_chair_floor_legs.png",
+      "assets/library_v7/P15.jpg",
+      "build_static_v2/S14.wav"
+    ],
+    "boards": {
+      "125": "storyboards/2026-12-14/125.jpg",
+      "126": "storyboards/2026-12-14/126.jpg",
+      "127": "storyboards/2026-12-14/127.jpg",
+      "128": "storyboards/2026-12-14/128.jpg",
+      "129": "storyboards/2026-12-14/129.jpg",
+      "131": "storyboards/2026-12-14/131.jpg",
+      "133": "storyboards/c02_original/033.jpg",
+      "134": "storyboards/2026-12-14/134.jpg",
+      "135": "storyboards/2026-12-14/135.jpg",
+      "136": "storyboards/2026-12-14/136.jpg",
+      "136A": "storyboards/2026-12-14/136A.jpg",
+      "137": "storyboards/2026-12-14/137.jpg"
+    }
+  }
+]
